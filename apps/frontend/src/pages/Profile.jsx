@@ -39,8 +39,9 @@ const Profile = () => {
     { icon: <MapPin size={20} />, label: 'Location Settings', value: user?.settings?.location?.radius + ' km', path: '/settings/location' },
     { icon: <Bell size={20} />, label: 'Notifications', value: 'On', path: '/settings/notifications' },
     { icon: <Shield size={20} />, label: 'Privacy & Safety', value: '', path: '/settings/privacy' },
-    { icon: <Settings size={20} />, label: 'Preferences', value: '', path: '/settings/preferences' },
-    { icon: <Shield size={20} />, label: 'Bug Report (Supabase)', value: '', path: '/bug-report' },
+    { icon: <Settings size={20} />, label: 'Discovery Preferences', value: '', path: '/settings/preferences' },
+    { icon: <Shield size={20} />, label: 'Security & Account', value: '', path: '/settings/security' },
+    { icon: <Shield size={20} />, label: 'Bug Report', value: '', path: '/bug-report' },
   ];
 
   return (

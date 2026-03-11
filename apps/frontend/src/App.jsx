@@ -14,9 +14,12 @@ import LocationSettings from './pages/settings/LocationSettings';
 import NotificationsSettings from './pages/settings/NotificationsSettings';
 import PrivacySettings from './pages/settings/PrivacySettings';
 import PreferencesSettings from './pages/settings/PreferencesSettings';
+import SecuritySettings from './pages/settings/SecuritySettings';
 import BugReport from './pages/BugReport';
 import LikesReceived from './pages/LikesReceived';
 import ProfileViews from './pages/ProfileViews';
+import ForgotPassword from './pages/ForgotPassword';
+import VerifyEmail from './pages/VerifyEmail';
 import './index.css';
 
 const ProtectedRoute = ({ children }) => {
@@ -114,6 +117,13 @@ const App = () => {
           </ProtectedRoute>
         } />
         
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+        <Route path="/verify-email" element={<VerifyEmail />} />
+
+        <Route path="/settings/security" element={
+          <ProtectedRoute><SecuritySettings /></ProtectedRoute>
+        } />
+
         <Route path="/" element={<Navigate to="/discovery" />} />
       </Routes>
     </BrowserRouter>

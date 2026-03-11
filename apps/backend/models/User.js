@@ -3,7 +3,19 @@ const mongoose = require('mongoose');
 const userSchema = new mongoose.Schema({
   name: { type: String, required: true },
   email: { type: String, required: true, unique: true },
+  phoneNumber: { type: String, unique: true, sparse: true },
   password: { type: String, required: true },
+  isEmailVerified: { type: Boolean, default: false },
+  isPhoneVerified: { type: Boolean, default: false },
+  otp: {
+    code: String,
+    expiresAt: Date
+  },
+  twoFactor: {
+    enabled: { type: Boolean, default: false },
+    secret: String
+  },
+  accountStatus: { type: String, enum: ['active', 'deleted'], default: 'active' },
   age: { type: Number, required: true },
   gender: { type: String, enum: ['male', 'female', 'other'], required: true },
   bio: { type: String, default: '' },
