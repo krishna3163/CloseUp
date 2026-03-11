@@ -1,0 +1,19 @@
+{
+  "name": "dating-app",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev -w apps/backend",
+    "dev:frontend": "npm run dev -w apps/frontend",
+    "build": "npm run build --workspaces",
+    "test": "npm test --workspaces",
+    "test:integration": "npm test --workspaces -- --testPathPattern=integration",
+    "test:e2e": "echo 'Run Cypress or Playwright here'",
+    "lint": "echo 'Running linting...'",
+    "load-test": "node load_test.js"
+  }
+}

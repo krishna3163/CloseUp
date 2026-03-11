@@ -1,0 +1,6 @@
+{
+  "name": "@dating-app/utils",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true
+}

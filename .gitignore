@@ -1,0 +1,12 @@
+node_modules
+.env
+dist
+.vite
+.cache
+*.log
+package-lock.json
+build
+.DS_Store
+apps/frontend/dist
+apps/backend/node_modules
+apps/frontend/node_modules
